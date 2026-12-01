@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Local application data (may contain personal information)
+data/*
+!data/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime files
+*.log
+*.tmp
+*.pid
+
+# Backups and local exports
+*.bak
+*.bak.*
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Coverage / generated output
+coverage/
+dist/
+build/

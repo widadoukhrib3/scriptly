@@ -1,0 +1,21 @@
+{
+  "name": "scriptly-learning-platform",
+  "version": "1.1.0",
+  "private": true,
+  "description": "A full-stack JavaScript learning platform with guided courses, coding practice, assessments, progress tracking, and learner community features.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "promote-admin": "node backend/promote-admin.js",
+    "test": "node --test",
+    "check": "node --check backend/server.js && node --check backend/store.js && node --check backend/middleware/security-headers.js && node --check backend/promote-admin.js && node --check public/assets/js/app.js && node --check public/assets/js/client.js && node --check public/assets/js/extra.js && node --check public/assets/js/theme.js && node --check public/assets/js/ambient.js && node --check test/api.test.js",
+    "test:watch": "node --test --watch"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

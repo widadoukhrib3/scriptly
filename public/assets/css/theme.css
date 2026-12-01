@@ -1,0 +1,81 @@
+/* Shared palette for the app, landing page, account screens, and information pages. */
+body.theme-light {
+  color-scheme: light;
+  background: #f3f5f2;
+  color: #202923;
+}
+body.theme-light .site-footer,
+body.theme-light .top,
+body.theme-light .side {
+  background: #fbfcfa;
+  border-color: #d5ddd6;
+  color: #354139;
+}
+body.theme-light .site-footer .footer-brand .brand,
+body.theme-light .site-footer nav h2 { color: #202923; }
+body.theme-light .site-footer .footer-brand p,
+body.theme-light .site-footer .footer-brand small,
+body.theme-light .site-footer nav a { color: #4c5a50; }
+body.theme-light .info-page,
+body.theme-light .auth-page,
+body.theme-light .community-public { color: #202923; }
+body.theme-light .info-page p,
+body.theme-light .info-page li { color: #4f5b53; }
+body.theme-light .info-header,
+body.theme-light .auth-header,
+body.theme-light .community-public-header { border-color: #d5ddd6; }
+body.theme-light .info-header a:last-child,
+body.theme-light .info-page main a,
+body.theme-light .auth-header > a:last-of-type,
+body.theme-light .community-login { color: #963c25; }
+body.theme-light .auth-card,
+body.theme-light .community-public-compose,
+body.theme-light .community-public .discussion {
+  background: #fff;
+  border-color: #d5ddd6;
+  color: #202923;
+  box-shadow: 0 12px 34px #27372c0c;
+}
+body.theme-light .auth-card .muted,
+body.theme-light .community-public .muted,
+body.theme-light .community-preview-note { color: #58645c; }
+body.theme-light .auth-card .field,
+body.theme-light .community-public .field {
+  background: #fff;
+  border-color: #c7d2c9;
+  color: #202923;
+}
+body.theme-light .community-public-compose > span { color: #58645c; }
+body.theme-light .community-public-compose > span a { color: #963c25; }
+/* The landing page has its own visual system, so give its surfaces explicit light values. */
+body.theme-light.landing-body,
+body.theme-light.landing-body .shell { background-color: #f3f5f2; color: #202923; }
+body.theme-light.landing-body .gridbg {
+  background-image: linear-gradient(#27372c0a 1px, transparent 1px), linear-gradient(90deg,#27372c0a 1px,transparent 1px);
+}
+body.theme-light.landing-body .nav { border-color: #d5ddd6; }
+body.theme-light.landing-body .links,
+body.theme-light.landing-body .micro,
+body.theme-light.landing-body .hero p,
+body.theme-light.landing-body .muted,
+body.theme-light.landing-body .card p,
+body.theme-light.landing-body .cardfoot,
+body.theme-light.landing-body .challenge p,
+body.theme-light.landing-body .quote { color: #56635a; }
+body.theme-light.landing-body .pill,
+body.theme-light.landing-body .ghost { color: #344138; border-color: #cbd5cd; }
+body.theme-light.landing-body .editor,
+body.theme-light.landing-body .output,
+body.theme-light.landing-body .card,
+body.theme-light.landing-body .challenge,
+body.theme-light.landing-body .quote { background-color: #fff; border-color: #d5ddd6; }
+body.theme-light.landing-body .editorbar { background: #edf1ed; border-color: #d5ddd6; }
+body.theme-light.landing-body .code { color: #29342d; }
+body.theme-light.landing-body .section,
+body.theme-light.landing-body .footer { border-color: #d5ddd6; }
+body.theme-light.landing-body .quote b,
+body.theme-light.landing-body .footer-links h3 { color: #202923; }
+body.theme-light.landing-body .footer,
+body.theme-light.landing-body .footer-brand p,
+body.theme-light.landing-body .footer-brand small { color: #56635a; }
+
